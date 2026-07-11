@@ -1,0 +1,20 @@
+# Credentials & secrets — NEVER COMMIT
+.env
+*.env
+!.env.example
+
+# Saved browser sessions (contain auth cookies)
+.sessions/
+
+# Downloaded reports, spreadsheets, generated tables
+reports/
+*.xlsx
+*.csv
+
+# Node
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db

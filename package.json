@@ -1,0 +1,23 @@
+{
+  "name": "bscpro-report-skill",
+  "version": "1.0.0",
+  "description": "Pull every metrics report from bscpro.com (appointments, production, recruits, licensing) to Excel + markdown. A drop-in skill for AI agents.",
+  "type": "module",
+  "scripts": {
+    "appointments": "node scripts/download_appointments.js",
+    "production": "node scripts/download_production.js",
+    "recruits": "node scripts/download_recruits.js",
+    "licensing": "node scripts/download_licensing.js",
+    "all": "node scripts/download_appointments.js && node scripts/download_production.js && node scripts/download_recruits.js && node scripts/download_licensing.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "playwright": "^1.44.0",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
